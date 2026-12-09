@@ -8,7 +8,7 @@ To classify images of cats, dogs, and pandas using Transfer Learning and PyTorch
 Dataset Name: cats, dogs and pandas dataset
 ## Kaggle Usage: 
 Download the Cats, Dogs and Pandas dataset from Kaggle using the dataset link and Kaggle API.
-Kaggle Link:
+#### Kaggle Link:
 https://www.kaggle.com/datasets/sohampatel26/animal-detection-dataset-cats-dogs-and-pandas
 
 ## Step-by-Step Procedure
